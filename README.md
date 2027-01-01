@@ -6,7 +6,7 @@ Instructions for local deployment:
 
 Clone the repository, then run the following command in the root directory to start the backend:
 
-`air`\
+`air`
 
 Next, create another terminal, and start the React frontend in the client directory using the following commands:
 
