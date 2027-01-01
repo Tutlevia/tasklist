@@ -4,10 +4,11 @@ To try out the app yourself, you can visit https://tasklist-frontend-theta.verce
 
 Instructions for local deployment:
 
-Clone the repository, then run the following command in the root directory to start the backend:\
+Clone the repository, then run the following command in the root directory to start the backend:
 
 `air`\
-Next, create another terminal, and start the React frontend in the client directory using the following commands:\
+
+Next, create another terminal, and start the React frontend in the client directory using the following commands:
 
 `cd client`\
 `npm run dev` 
